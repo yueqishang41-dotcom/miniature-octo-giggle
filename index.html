@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Vocabulary Picture Book</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>English Vocabulary Picture Book</h1>
+            <p class="subtitle">Learn everyday objects in different rooms</p>
+        </header>
+
+        <!-- Home Page: Room Selection -->
+        <section class="home-page" id="home-page">
+            <div class="room-slider">
+                <button class="slider-btn prev-btn" aria-label="Previous room">
+                    <span>&#10094;</span>
+                </button>
+
+                <div class="rooms-container">
+                    <div class="room-card" data-room="kitchen">
+                        <div class="room-image">
+                            <div class="room-placeholder">🍳</div>
+                        </div>
+                        <h2>Kitchen</h2>
+                        <p>Explore kitchen items</p>
+                    </div>
+
+                    <div class="room-card" data-room="drawing-room">
+                        <div class="room-image">
+                            <div class="room-placeholder">🛋️</div>
+                        </div>
+                        <h2>Drawing Room</h2>
+                        <p>Explore living room items</p>
+                    </div>
+
+                    <div class="room-card" data-room="bedroom">
+                        <div class="room-image">
+                            <div class="room-placeholder">🛏️</div>
+                        </div>
+                        <h2>Bedroom</h2>
+                        <p>Explore bedroom items</p>
+                    </div>
+                </div>
+
+                <button class="slider-btn next-btn" aria-label="Next room">
+                    <span>&#10095;</span>
+                </button>
+            </div>
+
+            <div class="slider-indicators">
+                <span class="indicator active" data-index="0"></span>
+                <span class="indicator" data-index="1"></span>
+                <span class="indicator" data-index="2"></span>
+            </div>
+        </section>
+
+        <!-- Room Page: Items Display -->
+        <section class="room-page" id="room-page">
+            <!-- Room Navigation Tabs -->
+            <nav class="room-nav">
+                <button class="room-tab" data-room="kitchen">
+                    <span class="tab-icon">🍳</span>
+                    <span class="tab-name">Kitchen</span>
+                </button>
+                <button class="room-tab" data-room="drawing-room">
+                    <span class="tab-icon">🛋️</span>
+                    <span class="tab-name">Drawing Room</span>
+                </button>
+                <button class="room-tab" data-room="bedroom">
+                    <span class="tab-icon">🛏️</span>
+                    <span class="tab-name">Bedroom</span>
+                </button>
+            </nav>
+
+            <!-- Items Content -->
+            <div class="items-content">
+                <div class="items-header">
+                    <button class="back-btn" id="back-btn">
+                        <span class="back-icon">←</span>
+                        <span>Back to Home</span>
+                    </button>
+                    <h2 id="room-title">Kitchen Items</h2>
+                </div>
+                <div class="items-grid" id="items-grid">
+                    <!-- Items will be dynamically inserted here -->
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
